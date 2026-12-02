@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mark%20%22Nature%22%20Chindudzi&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Solutions%20Architect&descSize=18&descAlignY=60" alt="Header banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mark%20%22Nature%22%20Chindudzi&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Data%20Scientist&descSize=18&descAlignY=60" alt="Header banner" />
 </p>
 
 <p align="center">
@@ -23,6 +23,9 @@
 🏛️ **Software Solutions Architect** at Sevaio (ADRs, system blueprints, architectural reviews) <br>
 🎓 BSc (Hons) Computer Science, **Africa University** — Aug 2023 → Jun 2027 <br>
 🌱 *“munhu munhu muvanhu”* (UBUNTU) — I build with and for people
+🧰 [NaxionAI Freelancers](https://github.com/naxionai)
+
+
 
 ---
 
