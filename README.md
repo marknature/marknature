@@ -1,112 +1,124 @@
-<!--- Header --->
-<!---
+<!-- HEADER -->
 <p align="center">
-<a href="https://github.com/marknature">
-    <img src="https://github.com/marknature/marknature/blob/main/assets/Bottom_up.svg" alt="Header">
-</a>
-</p>
---->
-
-<p align="">
-<a href="https://github.com/marknature">
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2000&pause=100&multiline=true&width=500&height=80&lines=Welcome+%7C+Bienvenu+%7C+Mauya;Je+suis+%7C+Ek+is+%7C+Ndini+%7C+I+am+Nature;Merging+Science+with+Imagination" alt="Typing SVG" />
-</a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mark%20%22Nature%22%20Chindudzi&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Solutions%20Architect&descSize=18&descAlignY=60" alt="Header banner" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand gif" aria-hidden="true" width="20"> Emerging Computer Science Luminary | Illuminating Possibilities with AI, AGI, and Big Data <br>
-🔬 Data Science, Python Virtuoso | Crafting Insights from Data <br>
-🚀 Empowering Teams, Inspiring Change | Merging Science with Imagination <br>
-🌱 Mark 'Nature' Chindudzi | “munhu munhu muvanhu” (UBUNTU)
+<p align="center">
+  <a href="https://github.com/marknature">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=1200&pause=400&color=4FC3F7&center=true&vCenter=true&multiline=false&width=640&height=40&lines=Welcome+%7C+Bienvenu+%7C+Mauya;Je+suis+%7C+Ek+is+%7C+Ndini+%7C+I+am+Nature;Building+multi-agent+AI+systems;Shipping+LLM+products+for+Southern+Africa;Merging+Science+with+Imagination" alt="Typing SVG" />
+  </a>
+</p>
 
-- **Africa University** “Investing in Africa’s Future”
-  - Bachelor of Science Honours in Computer Science
-  - August 2023 - June 2027
-  - 📍 Mutare, Manicaland Province, Zimbabwe
+<p align="center">
+  <img src="https://img.shields.io/badge/Forward%20Deployed%20AI%2FML%20Engineer-AI%20Institute%20Africa-0f2027?style=for-the-badge" alt="Role" />
+  <img src="https://img.shields.io/badge/Solutions%20Architect-Sevaio-203a43?style=for-the-badge" alt="Role" />
+  <img src="https://img.shields.io/badge/Based%20in-Zimbabwe%20%F0%9F%87%BF%F0%9F%87%BC-2c5364?style=for-the-badge" alt="Location" />
+</p>
 
-- Open to project collaborations
-- You can reach me through: <a href="https://linktr.ee/marknature" title="Linktree"><img alt="Email"  src="https://img.shields.io/badge/website-f59042?style=for-the-badge&logo=About.me&logoColor=white" height="30" align="center"/></a> <a href="mailto:dev.markchindudzi716@gmail.com" title="Email"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" align="center"/></a>
+---
 
-- <a href="https://www.linkedin.com/in/marknature-c/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhijit patil" height="30" width="40" /></a> 
-<a href="https://www.instagram.com/marknature_/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abhi_patil.20" height="30" width="40" /></a> 
-<a href="https://linktr.ee/marknature" target="blank"><img align="center" src="https://github.com/marknature/marknature/blob/main/assets/icons8-linktree.svg" alt="abhi_patil.20" height="35" width="45" /></a>
+<img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand" aria-hidden="true" width="20"> **Hi, I'm Mark** — I design and ship AI systems end to end: from architecture decisions and data pipelines to LLMOps in production.
 
-- **NOTE** : You can **fork** and **contribute** to any of the projects <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="25" height="25" align="center" />
+🤖 Forward Deployed **AI/ML Engineer** at the Artificial Intelligence Institute Africa <br>
+🏛️ **Software Solutions Architect** at Sevaio (ADRs, system blueprints, architectural reviews) <br>
+🎓 BSc (Hons) Computer Science, **Africa University** — Aug 2023 → Jun 2027 <br>
+🌱 *“munhu munhu muvanhu”* (UBUNTU) — I build with and for people
 
-<!--- Hobbies Label --->
+---
+
+## 🚀 What I'm building
+
+| Project | What it is | Stack |
+|---|---|---|
+| **KuwanaAI** — [kuwana.aiinstituteafrica.com](https://kuwana.aiinstituteafrica.com) | Decision-intelligence platform for Zimbabwe & Southern Africa. Turns plain-language queries into eligible options, total-cost comparisons and explainable recommendations across telecom, banking and insurance. Hybrid retrieval (Postgres FTS + embeddings, RRF + LLM rerank), free-first model router with fallback, quotas and budget caps, and an AI PR reviewer in CI/CD. | Next.js · TypeScript · PostgreSQL · Prisma · pg-boss · Redis · Ollama · OpenRouter · Playwright |
+| **NaxionAI Agents** | "Naxie", a multi-agent AI Chief Operating Officer across Telegram, WhatsApp, email, voice and web. Persistent memory, inbox/calendar triage, task routing to specialist sub-agents with human-in-the-loop approval gates. | Node.js · React · LangGraph · pgvector · MongoDB Atlas · Ollama · Docker |
+| **Platforms I lead** | Cognify · RiftsX · Validate.ai · ChiedzaAI (ZivaBasa) | AI Institute Africa |
+
+---
+
+## 🧰 Tech stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,rust,postgres&perline=7" alt="Languages" />
+
+**Frameworks & libraries**
+
+<img src="https://skillicons.dev/icons?i=nextjs,nodejs,react,vite,expo,fastapi,prisma,tailwind&perline=8" alt="Frameworks" />
+
+**AI, data & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,githubactions,pytorch,tensorflow,opencv&perline=8" alt="Infrastructure" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,vscode,github,linux,bash&perline=5" alt="Tools" />
+
+<sub>Also: LangGraph · RAG · LLMOps · Ollama · OpenRouter · Agents SDK · PM2 · Playwright · Vitest · Claude Code · OpenAI Codex</sub>
+
+</div>
+
+---
+
+## 📊 GitHub stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=marknature&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=marknature&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=marknature&theme=tokyonight&hide_border=true" alt="Streak" />
+  <br />
+  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=marknature&theme=tokyonight" alt="Repos per language" />
+  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=marknature&theme=tokyonight" alt="Most commit language" />
+  <br />
+  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=marknature&theme=tokyonight&utcOffset=2" alt="Productive time" />
+  <br /><br />
+  <img src="https://img.shields.io/github/followers/marknature?style=for-the-badge&logo=github&color=2c5364" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=marknature&style=for-the-badge&color=203a43&label=PROFILE+VIEWS" alt="Profile views" />
+</div>
+
+<p align="center">
+  <img width="100%" src="assets/github-snake.svg" alt="contribution snake" />
+</p>
+
+---
+
+## 🎓 Education & certifications
+
+- **Africa University** — BSc Honours in Computer Science (Aug 2023 – Jun 2027) · 📍 Mutare, Zimbabwe
+- **DataCamp** — AI Engineer for Data Scientists Associate · AI Ethics · Introduction to Python
+- **Corporate Finance Institute** — Data Science & ML Fundamentals, Statistics Fundamentals, Business Intelligence
+- **Cisco / OpenEDG** — Python Essentials 1 & 2, Introduction to Modern AI, Introduction to Data Science
+- **OpenCV University** — OpenCV, TensorFlow Keras and Python bootcamps
+- **TEFL Professional Institute** — Teaching English as a Foreign Language (120 h)
+
+🗣️ English · Shona · Afrikaans · Ndebele · Xhosa · French
+
+---
+
+## 🤝 Let's connect
+
+Open to project collaborations — fork and contribute to any of my projects <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="22" height="22" align="center" />
+
+<p>
+  <a href="https://linktr.ee/marknature"><img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" /></a>
+  <a href="https://www.linkedin.com/in/marknature-c/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:dev.markchindudzi716@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.instagram.com/marknature_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+
 <details>
-  <summary>🌱Hobbies</summary>
-🍽️ 🛌 👨🏻‍💻 💪 🔁 
-</br> 
-  🎹 Learning to play Piano
-  💪 WorkingOut
-  👨‍🍳 Junior Chef
-  🧁 Baking
-  📸 Photography
-</br>
-  🌱nature_
+  <summary>🌱 Outside the code</summary>
+  <br />
+
+  🏉 Rugby · 🥾 Hiking · 💪 Gym · 👨‍🍳 Cooking · 🧁 Baking · 🎹 Music (learning piano) · 📸 Photography · ✈️ Travel
 </details>
 
-<div align="center">
-    
-<!--- QUOTE -->
-### 🎲 Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=vision-friendly-dark)
-
-</div>
-
-## Languages and Tools 
-<div align="center">
-
-### Languages:
-| Python3 | C# | JS | Java | C |
-|----------|----------|----------|----------|-----|
-|  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python"  alt="Python" width="55" height="55"/> |  <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" title="C#"  alt="C#" width="55" height="55"/> |  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="55" height="55"/> | <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="java" alt="java" width="55" height="55"/>| <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="c" alt="c" width="55" height="55"/>|
-
-### Best frameworks and main libraries for Python3:
-
-| Pytorch | Selenium | Numpy | Pandas | Sklearn | Matplotlib | OpenCV |
-|----------|----------|----------|----------|----------|----------|----------|
-|  <img src="https://github.com/devicons/devicon/blob/master/icons/pytorch/pytorch-original.svg" title="Pytorch"  alt="Pytorch" width="55" height="55"/>|  <img src="https://github.com/devicons/devicon/blob/master/icons/selenium/selenium-original.svg" title="Selenium"  alt="Selenium" width="55" height="55"/>|  <img src="https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-original-wordmark.svg" title="Numpy" alt="Numpy" width="55" height="55"/>|  <img src="https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original.svg" title="Pandas" alt="Pandas" width="55" height="55"/>|  <img src="https://github.com/devicons/devicon/blob/master/icons/scikitlearn/scikitlearn-original.svg" title="sklearn" alt="sklearn" width="55" height="55"/>|  <img src="https://github.com/devicons/devicon/blob/master/icons/matplotlib/matplotlib-original.svg" title="mpl" alt="mpl" width="55" height="55"/>| <img src="https://github.com/devicons/devicon/blob/master/icons/opencv/opencv-original.svg" title="mpl" alt="mpl" width="55" height="55"/>|
-
-### My tools for Data Manipulation:
-
-| Conda | Jupyter | MySQL |
-|----------|----------|----------|
-|<img src="https://github.com/devicons/devicon/blob/master/icons/anaconda/anaconda-original-wordmark.svg" title="Anaconda" alt="Conda" width="55" height="55"/>|<img src="https://github.com/devicons/devicon/blob/master/icons/jupyter/jupyter-original-wordmark.svg" title="Jupiter" alt="Jupiter" width="55" height="55"/>|<img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="55" height="55"/>|
-
-</div>
-
-<!--- Image --->
-<div id="header" align="center">
-    <img alt="Coding" width="550" src="https://media1.tenor.com/images/c0501a3e698bd33966ec1d98cc07048d/tenor.gif?itemid=8595411">
-</div>
-
-
-<!---SNAKE---> 
+<!-- FOOTER -->
 <p align="center">
- <img width="1000" src="assets/github-snake.svg" alt="snake"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=twinkling" alt="Footer" />
 </p>
 
-
-<!--- Image --->
-<div align="center">
-  <img src="assets/header_.png">
-</div>
-
-
-<!--- FOOTER ---> 
-<p align="center">
-     <img width="1100" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
-
-
-<!--- Python Logo --->
-<a href="https://www.python.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" align="right" height="48" width="48" ></a>
-
-
-<!-- Proudly Assambled with Nature -->
-
-<!---
-marknature/marknature is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<!-- Proudly assembled with Nature -->
